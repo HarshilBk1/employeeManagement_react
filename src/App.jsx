@@ -1,0 +1,17 @@
+import { useState ,useEffect} from 'react'
+import './App.css'
+import EmployeeForm from "./components/EmployeeForm"
+
+
+
+function App() {
+  const [count, setCount] = useState(0)
+
+  return (
+    <>
+
+    </>
+  )
+}
+
+export default App
